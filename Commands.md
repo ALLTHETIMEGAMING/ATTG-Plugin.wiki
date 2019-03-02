@@ -17,7 +17,6 @@
 ### ****EVENT COMMAND****
 * (AGCIMTF) Turns on CI VS MTF next round
 ### ****OTHER COMMANDS****
-* (AGHELP) This command
-* (AMMO) (Players name) Gives player 100000 ammo
-* (UP) (Players name)
-* (Citem) Enables custom items
+* (AGAMMO) (Players name) Gives player 100000 ammo
+* (AGUP) (Players name)
+* (AGCitem) Enables custom items
