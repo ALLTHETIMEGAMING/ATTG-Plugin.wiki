@@ -1,1 +1,1 @@
-Welcome to the Event-Admin-Plugin wiki!
+Welcome to the ATTG-Plugin wiki!
