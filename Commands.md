@@ -1,11 +1,10 @@
+# Commands
 | Command      | Parameters| Description |
 | :-------------: | :---------: | :---------: | 
 | AGTL | NONE | Turns on all Tesla |
 | AGEL | NONE | Toggles Elevator locking |
 | AGTLR | NONE | Toggles Tesla Gates |
 | AGELR | Float | Changes elevator speed |
-| AG106D | NONE | Toggles recontaining SCP-106 |
-| AGS079 | NONE | SCP-079s generators time to 10 sec |
 | AGP079 | NONE | Opens SCP-079 Generators |
 | AGE079 | NONE | Ejects all tablets from generators |
 | AGL079 | NONE | Levels up 079 and gives AP |
@@ -13,8 +12,10 @@
 | AGVOTEC | NONE| Clears Vote |
 | AGVOTES | NONE | Displays Vote |
 | AGVOTEBC| NONE | Displays how to vote |
-| AGCIMTF | enable / disable |Turns on CI VS MTF next round |
-| AGAMMO | Players name |Gives player 100000 ammo|
-| AGUP | Players name | TPs player up from there position |
-| AGCITEM | NONE | Enables custom items |
+| AGAMMO | Players Name | Gives player 100000 ammo|
+| AGUP | Players Name | TPs player up from there position |
 | AGDISABLE | NONE | Disables Event Plugin |
+| AGSHAKE | NONE | Shakes screens of all players |
+| AGSPEED | Player Name | Sets speed of player |
+| AGSPEEDA | Float | Sets speed of all 939s |
+| AG079T | Float | Sets Start time of all generators|
