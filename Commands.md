@@ -19,3 +19,14 @@
 | AGSPEED | Player Name | Sets speed of player |
 | AGSPEEDA | Float | Sets speed of all 939s |
 | AG079T | Float | Sets Start time of all generators|
+| AGSGOD | None | Starts SCP God Event|
+| AGLIGHTS| Float| Turns off all lights in LCZ and HCZ |
+| AGRS| None | Round Stats |
+| AGTH| None | Shows Team # |
+| AGIH| None | Shows all Items |
+| AGFAKE | Player| Drops a body of the player |
+| AGLOCK | Player | Lets player lock doors|
+| AGULOCK | Player | Lets player unlock doors|
+| AGELOCK | Player | Lets player lock Elevators|
+| AGEULOCK | Player | Lets player unlock Elevators|
+| AGBLAST | None | Closes nuke blast doors|
