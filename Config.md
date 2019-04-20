@@ -9,3 +9,4 @@
 | attg_gen_hand | Bool | True | Allows all players able to open Generators with out a keycard in hand |
 | attg_command_disable_ranks | List | owner | Roles that can disable the ATTG Command Plugin. |
 | attg_command_disable | Bool | false | Disables ATTG Command Plugin |
+| attg_elevator_speed | Float | 1f | Default Elevator speed |
